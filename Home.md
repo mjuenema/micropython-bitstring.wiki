@@ -27,4 +27,5 @@ apt-get install micropython ???
  1021  micropython -m upip install micropython-ffilib
 micropython-re-pcre
 micropython-io
+micropython-unittest
 ```
