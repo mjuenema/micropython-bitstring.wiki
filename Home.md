@@ -2,6 +2,8 @@
 
 Currently just some notes for myself.
 
+http://hinch.me.uk/html/reference/speed_python.html
+
 ```
 apt-get install micropython ???
   983  micropython -m upip install micropython-copy
